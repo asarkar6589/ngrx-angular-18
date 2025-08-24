@@ -1,0 +1,11 @@
+<div class="counter-container">
+    <h1 class="heading">Counter App</h1>
+
+    <div class="value">{{count$ | async}}</div>
+
+    <div class="operation-buttons">
+        <button (click)="incrementCounter()" class="plus">Increment</button>
+        <button (click)="decrementCounter()" class="minus">Decrement</button>
+        <button (click)="resetCounter()" class="reset">Reset</button>
+    </div>
+</div>
